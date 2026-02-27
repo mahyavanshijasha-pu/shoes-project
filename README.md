@@ -1,0 +1,2 @@
+# shoes-project
+django project
